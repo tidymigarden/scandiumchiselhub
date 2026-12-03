@@ -45,11 +45,25 @@ void sum_odds() {
     (void)acc;
 }
 
+void xor_checksum() {
+    int values[4] = {12, 7, 25, 40};
+    int checksum = 0;
+    for (int i = 0; i < 4; ++i) checksum ^= values[i];
+    (void)checksum;
+}
+
+void binomial_small() {
+    int n = 6, k = 2;
+    int result = 1;
+    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
+    (void)result;
+}
+
 extern "C" int lucid_ripple();
-extern "C" void ivory_thicket();
-extern "C" void frost_compass();
-extern "C" void verdant_hollow();
-extern "C" void silver_bridge();
+extern "C" void golden_grove();
+extern "C" void cobalt_spruce();
+extern "C" void bright_quartz();
+extern "C" void vivid_marble();
 
 int main() {
     triangular_number();
@@ -58,9 +72,11 @@ int main() {
     balanced_sum();
     count_multiples();
     sum_odds();
-    ivory_thicket();
-    frost_compass();
-    verdant_hollow();
-    silver_bridge();
+    xor_checksum();
+    binomial_small();
+    golden_grove();
+    cobalt_spruce();
+    bright_quartz();
+    vivid_marble();
     return lucid_ripple();
 }
