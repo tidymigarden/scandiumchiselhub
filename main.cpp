@@ -29,18 +29,38 @@ void balanced_sum() {
     (void)balanced;
 }
 
+void count_multiples() {
+    int count = 0;
+    for (int i = 1; i <= 100; ++i) {
+        if (i % 7 == 0) count += 1;
+    }
+    (void)count;
+}
+
+void sum_odds() {
+    int acc = 0;
+    for (int i = 1; i <= 10; ++i) {
+        if (i % 2 != 0) acc += i;
+    }
+    (void)acc;
+}
+
 extern "C" int lucid_ripple();
-extern "C" void calm_harbor();
-extern "C" void subtle_quartz();
-extern "C" void swift_ripple();
+extern "C" void ivory_thicket();
+extern "C" void frost_compass();
+extern "C" void verdant_hollow();
+extern "C" void silver_bridge();
 
 int main() {
     triangular_number();
     min_of_two();
     gcd_triple();
     balanced_sum();
-    calm_harbor();
-    subtle_quartz();
-    swift_ripple();
+    count_multiples();
+    sum_odds();
+    ivory_thicket();
+    frost_compass();
+    verdant_hollow();
+    silver_bridge();
     return lucid_ripple();
 }
